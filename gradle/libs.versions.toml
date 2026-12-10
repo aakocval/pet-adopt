@@ -27,7 +27,7 @@ coroutines = "1.11.0"
 turbine = "1.2.1"
 kotlinx-collections-immutable = "0.5.2"
 mockk = "1.14.12"
-ktlintGradle = "14.2.0"
+ktlintGradle = "15.0.0"
 ktlintCli = "1.8.0"
 detekt = "1.23.8"
 
